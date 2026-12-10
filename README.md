@@ -46,6 +46,6 @@ unchess updates itself. When a new version is out, it asks before doing anything
 
 ## Credits
 
-By **unmorvid** and **blxnk**.
+By **unmorvid😈** and **blxnk**.
 
 The chess engine is [Stockfish](https://stockfishchess.org), licensed GPLv3. unchess does not bundle it: the app downloads the official release for you.
